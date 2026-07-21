@@ -1,0 +1,41 @@
+﻿  core.cxx
+  lzma_helper.cpp
+  imgui_demo.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\um\winnt.h(34,10): error C1083: Cannot open include file: 'ctype.h': No such file or directory
+  (compiling source file 'core.cxx')
+  
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\deps\lzma_helper.hpp(2,10): error C1083: Cannot open include file: 'stdio.h': No such file or directory
+  (compiling source file 'impl/deps/lzma_helper.cpp')
+  
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui_demo.cpp')
+  
+  overlay.cxx
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\um\winnt.h(34,10): error C1083: Cannot open include file: 'ctype.h': No such file or directory
+  (compiling source file 'impl/ui/overlay.cxx')
+  
+  imgui.cpp
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui.cpp')
+  
+  imgui_draw.cpp
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui_draw.cpp')
+  
+  imgui_tables.cpp
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui_tables.cpp')
+  
+  imgui_widgets.cpp
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui_widgets.cpp')
+  
+  imgui_impl_win32.cpp
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui_impl_win32.cpp')
+  
+  imgui_impl_dx11.cpp
+C:\Users\Devin\Downloads\lame_[unknowncheats.me]_\lame\lame\impl\ImGui\imgui.h(76,10): error C1083: Cannot open include file: 'float.h': No such file or directory
+  (compiling source file 'impl/ImGui/imgui_impl_dx11.cpp')
+  
+  Generating Code...
